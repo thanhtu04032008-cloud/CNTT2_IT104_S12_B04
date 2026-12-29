@@ -135,10 +135,12 @@ img {
   background-color: #ffb020;
 }
 
+/* nội dung chính */
 main {
   padding: 16px;
 }
 
+/* Filter Panel */
 .filter-panel {
   display: none;
   padding: 16px;
@@ -147,12 +149,14 @@ main {
   background-color: #ffffff;
 }
 
+/* Product Grid */
 .product-grid {
-  display: flex;
+  display: flex 1 1 100%;
   flex-wrap: wrap;
   gap: 16px;
 }
 
+/* Product Card */
 .product-card {
   flex-basis: 100%;
   flex-grow: 1;
@@ -162,6 +166,7 @@ main {
   background-color: #ffffff;
 }
 
+/* Add Link */
 .add-link {
   display: block;
   padding: 10px 16px;
